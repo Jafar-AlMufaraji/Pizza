@@ -2,6 +2,10 @@
 
 A Windows Forms app for building a pizza order and seeing the total change with each selection. The order starts at **$30** for a medium pizza with thin crust, no toppings, and dine-in service.
 
+## Download for Windows
+
+**[Download Pizza.exe (v1.0.0)](https://github.com/Jafar-AlMufaraji/Pizza/releases/download/v1.0.0/Pizza.exe)** and double-click it to run. Requires Windows with .NET Framework 4.8 or later. No installer or Visual Studio is needed. The executable is unsigned.
+
 ## Try an order
 
 1. Choose a size and crust.
@@ -22,7 +26,7 @@ Confirmation is local to the app. It does not send an order to a restaurant or p
 
 For example, a large pizza with thick crust, mushrooms, and olives costs **$60** ($40 + $10 + $5 + $5).
 
-## Run on Windows
+## Build from source
 
 Install Visual Studio with the **.NET desktop development** workload and the **.NET Framework 4.8 targeting pack**.
 
